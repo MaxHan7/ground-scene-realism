@@ -11,6 +11,5 @@ description: 开发或诊断三维镜头里的写实材质与受光表现。用�
 
 - 多种材料都发同样的光、像贴片或丢了暗部时，查[反射环境与接触影](references/lighting.md)。
 - 按症状选读[玻璃与液体](references/glass.md)、[湿面](references/wet.md)、[雪与沉积物](references/snow.md)、[逆光织物](references/close-surface-tests.md#逆光织物)或[木材、陶与金属](references/close-surface-tests.md#表面与磨损)。
-- 需要追溯原始示范和研究时见[方法与出处](references/method-and-sources.md)。
 
 回到最终镜头复验。参考与前版可比时再并排。移动中才显露的异常回看相关短段。联动修改共享一次验收，区分整体改善与已验证的单项原因。影响目标的偏差仍在时，继续修正，或说明实际阻碍与尚待决定的取舍。
